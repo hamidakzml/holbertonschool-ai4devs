@@ -1,5 +1,14 @@
-def calculate_sum(a, b)
-    result = a + b
-    print(result)
+def calculate_average(numbers):
+    total = 0
 
-calculate_sum(5, 10)
+    for number in numbers
+        total += number
+
+    average = total / len(numbers)
+    return average
+
+
+numbers = [10, 20, 30, 40]
+result = calculate_average(numbers)
+
+print("Average:", result)
